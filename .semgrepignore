@@ -1,0 +1,29 @@
+# Compilation Maven
+target/
+
+# Compilation Gradle
+build/
+
+# Git
+.git/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Fichiers binaires
+*.class
+*.jar
+*.war
+
+# Rapports générés
+reports/
+
+# Journaux
+logs/
+*.log
+
+# Fichiers temporaires
+tmp/
+temp/
